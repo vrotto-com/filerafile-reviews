@@ -1,7 +1,111 @@
 {
-  "error": {
-    "code": 403,
-    "message": "The caller does not have permission",
-    "status": "PERMISSION_DENIED"
-  }
+  "rating": 5,
+  "userRatingCount": 104,
+  "reviews": [
+    {
+      "name": "places/ChIJkbvtEFFjwxQRvmgDeXOqCu0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2t4U2NWRjRNWEZVZW5CbFEzTnpUMGh5TjNZMWFGRRAB",
+      "relativePublishTimeDescription": "3 ay önce",
+      "rating": 5,
+      "text": {
+        "text": "Beklentimizi fazlasıyla karşıladı. Gerçekten kaliteli ürün iyi işçilik ve hızlı teslimatları var👍🙏",
+        "languageCode": "tr"
+      },
+      "originalText": {
+        "text": "Beklentimizi fazlasıyla karşıladı. Gerçekten kaliteli ürün iyi işçilik ve hızlı teslimatları var👍🙏",
+        "languageCode": "tr"
+      },
+      "authorAttribution": {
+        "displayName": "İsmail Çetinsoylu",
+        "uri": "https://www.google.com/maps/contrib/115760097490532511792/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX_V2yfEdN2VvRR0CCxOf9ShgSTeVkRfrustowRVGYDb3UGSnw=s128-c0x00000000-cc-rp-mo-ba2"
+      },
+      "publishTime": "2026-09-12T12:09:42.411368278Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2t4U2NWRjRNWEZVZW5CbFEzTnpUMGh5TjNZMWFGRRAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4U2NWRjRNWEZVZW5CbFEzTnpUMGh5TjNZMWFGRRAB!2m1!1s0x14c3635110edbb91:0xed0aaa73790368be"
+    },
+    {
+      "name": "places/ChIJkbvtEFFjwxQRvmgDeXOqCu0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tKbWVrRnNSbTVsVjJwa1UwNHhRVzB4Y0hBNGVFRRAB",
+      "relativePublishTimeDescription": "3 ay önce",
+      "rating": 5,
+      "text": {
+        "text": "Beş değişik ölçüde gölgelik için tente yaptırdım söz verdikleri kalitede ve istediğim şekilde geldi çok teşekkür ediyorum",
+        "languageCode": "tr"
+      },
+      "originalText": {
+        "text": "Beş değişik ölçüde gölgelik için tente yaptırdım söz verdikleri kalitede ve istediğim şekilde geldi çok teşekkür ediyorum",
+        "languageCode": "tr"
+      },
+      "authorAttribution": {
+        "displayName": "Cemal Bilekoğlu",
+        "uri": "https://www.google.com/maps/contrib/106137592169314398490/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWXBKEGjXs4C0CKOfJGqxj51pK6R8ycuStg35PUPUMsvn7pYz-d=s128-c0x00000000-cc-rp-mo-ba6"
+      },
+      "publishTime": "2026-08-27T11:47:35.640944482Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tKbWVrRnNSbTVsVjJwa1UwNHhRVzB4Y0hBNGVFRRAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKbWVrRnNSbTVsVjJwa1UwNHhRVzB4Y0hBNGVFRRAB!2m1!1s0x14c3635110edbb91:0xed0aaa73790368be"
+    },
+    {
+      "name": "places/ChIJkbvtEFFjwxQRvmgDeXOqCu0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2psMlJHVjZjRXRDYzJOUVYxUkJNMUZPTkdaelozYxAB",
+      "relativePublishTimeDescription": "2 ay önce",
+      "rating": 5,
+      "text": {
+        "text": "İlgi ve alakasından dolayı tüm firma yetkililerine çok teşekkür ediyorum gelen ürünler anlatıldığı gibi çok kaliteli",
+        "languageCode": "tr"
+      },
+      "originalText": {
+        "text": "İlgi ve alakasından dolayı tüm firma yetkililerine çok teşekkür ediyorum gelen ürünler anlatıldığı gibi çok kaliteli",
+        "languageCode": "tr"
+      },
+      "authorAttribution": {
+        "displayName": "Mustafa Coşgun",
+        "uri": "https://www.google.com/maps/contrib/100493937419385386404/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLoa11T5_b4PE5rt2ej_UKEZckztZ3xA69wsdYNzLQuhCb5HQ=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2026-09-28T17:39:02.072871566Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2psMlJHVjZjRXRDYzJOUVYxUkJNMUZPTkdaelozYxAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psMlJHVjZjRXRDYzJOUVYxUkJNMUZPTkdaelozYxAB!2m1!1s0x14c3635110edbb91:0xed0aaa73790368be"
+    },
+    {
+      "name": "places/ChIJkbvtEFFjwxQRvmgDeXOqCu0/reviews/Ci9DQUlRQUNvZENodHljRjlvT205UU1GOXJOM05IUkUxWVR6SnJPRFZxT1ZSQ1VVRRAB",
+      "relativePublishTimeDescription": "4 ay önce",
+      "rating": 5,
+      "text": {
+        "text": "Ürünleri gerçekten kaliteli güvenli ve ilgili bir firma gönül rahatlığıyla alışveriş yapabilirsiniz.",
+        "languageCode": "tr"
+      },
+      "originalText": {
+        "text": "Ürünleri gerçekten kaliteli güvenli ve ilgili bir firma gönül rahatlığıyla alışveriş yapabilirsiniz.",
+        "languageCode": "tr"
+      },
+      "authorAttribution": {
+        "displayName": "Furkan Capur",
+        "uri": "https://www.google.com/maps/contrib/102281709811854402649/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjV-3W9wjGh4K1hO4w6PIU8rHQ1Zy0z2VY_EKmcYoyCCd1oIjOI=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2026-07-28T14:30:27.136404418Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT205UU1GOXJOM05IUkUxWVR6SnJPRFZxT1ZSQ1VVRRAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205UU1GOXJOM05IUkUxWVR6SnJPRFZxT1ZSQ1VVRRAB!2m1!1s0x14c3635110edbb91:0xed0aaa73790368be"
+    },
+    {
+      "name": "places/ChIJkbvtEFFjwxQRvmgDeXOqCu0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2xWVlZDMXVSRlppVjJ4MU5tdFJSbDlsY214UlJFRRAB",
+      "relativePublishTimeDescription": "bir ay önce",
+      "rating": 5,
+      "text": {
+        "text": "Okul bahçemizde 34 metre uzunluk için aldık. Firma yetkilisi bizi hangi ürünü seçmemiz noktasında bizi bilgilendirdi. Okulumuz adına teşekkür ederiz.",
+        "languageCode": "tr"
+      },
+      "originalText": {
+        "text": "Okul bahçemizde 34 metre uzunluk için aldık. Firma yetkilisi bizi hangi ürünü seçmemiz noktasında bizi bilgilendirdi. Okulumuz adına teşekkür ederiz.",
+        "languageCode": "tr"
+      },
+      "authorAttribution": {
+        "displayName": "Abdullah Özakca",
+        "uri": "https://www.google.com/maps/contrib/109356206366945902851/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocL2p1zAeQpr8M4pN-MAf_lOViY1KTVJLKB-YUB7erFS8Wb8XQ=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2026-10-28T18:15:11.304741861Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2xWVlZDMXVSRlppVjJ4MU5tdFJSbDlsY214UlJFRRAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWVlZDMXVSRlppVjJ4MU5tdFJSbDlsY214UlJFRRAB!2m1!1s0x14c3635110edbb91:0xed0aaa73790368be"
+    }
+  ]
 }
